@@ -45,6 +45,7 @@ The JavaScript game logic randomly selects the computer's choice from:
 
 javascript
 ['rock', 'paper', 'scissors']
+
 The player's choice is compared with the computer's choice to determine the result.
 
 The scores are maintained using JavaScript variables:
